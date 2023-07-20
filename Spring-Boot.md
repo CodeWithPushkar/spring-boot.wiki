@@ -39,5 +39,5 @@ Client <http request> Controller <> Service layer                           <Dat
                                     [Dependency Injection]
                                     Repository class extending CRUD services
 
-[Road map to learn Spring-boot](https://www.geeksforgeeks.org/best-way-to-master-spring-boot-a-complete-roadmap/?ref=lbp) - 
+### Road map to learn Spring-boot  
  
