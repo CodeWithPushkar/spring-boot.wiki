@@ -12,7 +12,7 @@ Spring MVC which is a widely used module of spring which is used to create scala
 But main disadvantage of spring projects is that configuration is really time-consuming and can be a bit overwhelming for the new developers. Making the application production-ready takes some time if you are new to the spring.
 Solution to this is Spring Boot. Spring Boot is built on the top of the spring and contains all the features of spring. And is becoming favourite of developer’s these days because of it’s a rapid production-ready environment which enables the developers to directly focus on the logic instead of struggling with the configuration and set up.
 
-### **Features of Spring Boot**
+### Features of Spring Boot
 1. Spring Boot is built on the top of the conventional spring framework. So, it provides all the features of spring and is yet easier to use than spring.
 2. It allows to avoid heavy configuration of XML which is present in spring
 Unlike the Spring MVC Project, in spring boot everything is auto-configured. We just need to use proper configuration for utilizing a particular functionality.
@@ -27,7 +27,7 @@ war or jar files can be directly deployed on the Tomcat Server and Spring Boot p
 Microservice, as the name suggests is the name given to a module/service which focuses on a single type of feature, exposing an API(application peripheral interface).
 7. Provide production-ready features like health checks, and externalized configuration.
 
-### # Spring Boot flow architecture
+### Spring Boot flow architecture
 
 Layers in Spring Boot: There are four main layers in Spring Boot:
 1. Presentation Layer: As the name suggests, it consists of views(i.e. frontend part)
@@ -39,7 +39,7 @@ Client <http request> Controller <> Service layer                           <Dat
                                     [Dependency Injection]
                                     Repository class extending CRUD services
 
-### ### Road map to learn Spring-boot  
+### Road map to learn Spring-boot  
 1. Learn Java Programming
 2. Spring Framework
 Core:
