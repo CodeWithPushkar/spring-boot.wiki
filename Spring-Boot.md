@@ -28,6 +28,12 @@ Microservice, as the name suggests is the name given to a module/service which f
 
 # Spring Boot flow architecture
 
+Layers in Spring Boot: There are four main layers in Spring Boot:
+1. Presentation Layer: As the name suggests, it consists of views(i.e. frontend part)
+2. Data Access Layer: CRUD (create, retrieve, update, delete) operations on the database comes under this category.
+3. Service Layer: This consist of service classes and uses services provided by data access layers.
+4. Integration Layer: It consists of web different web services(any service available over the internet and uses [XML] messaging system).
+
 Client <http request> Controller <> Service layer                           <Database (JPA / SpringData)> Model
                                     [Dependency Injection]
                                     Repository class extending CRUD services
