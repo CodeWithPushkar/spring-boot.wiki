@@ -25,6 +25,7 @@ Unlike Spring MVC project where we have to manually add and install the tomcat s
 war or jar files can be directly deployed on the Tomcat Server and Spring Boot provides the facility to convert our project into war or jar files. Also, the instance of Tomcat can be run on the cloud as well.
 6. Microservice Based Architecture:
 Microservice, as the name suggests is the name given to a module/service which focuses on a single type of feature, exposing an API(application peripheral interface).
+7. Provide production-ready features like health checks, and externalized configuration.
 
 # Spring Boot flow architecture
 
@@ -37,4 +38,6 @@ Layers in Spring Boot: There are four main layers in Spring Boot:
 Client <http request> Controller <> Service layer                           <Database (JPA / SpringData)> Model
                                     [Dependency Injection]
                                     Repository class extending CRUD services
+
+[Road map to learn Spring-boot](https://www.geeksforgeeks.org/best-way-to-master-spring-boot-a-complete-roadmap/?ref=lbp) - 
  
