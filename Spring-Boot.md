@@ -6,7 +6,7 @@ The main goal of Spring Boot is to reduce development, unit test, and integratio
 It simplifies the configuration and setup process, allowing developers to focus more on writing code for their applications.
 Spring Boot, a module of the Spring framework, facilitates Rapid Application Development (RAD) capabilities.
 
-### # Introduction to Spring Boot
+### Introduction to Spring Boot
 Spring is widely used for creating scalable applications. For web applications Spring provides
 Spring MVC which is a widely used module of spring which is used to create scalable web applications.
 But main disadvantage of spring projects is that configuration is really time-consuming and can be a bit overwhelming for the new developers. Making the application production-ready takes some time if you are new to the spring.
